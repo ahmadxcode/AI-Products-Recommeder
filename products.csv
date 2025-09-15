@@ -1,0 +1,36 @@
+product_id,name,category,price,rating,description
+1,Smartphone 128GB,Electronics,270.26,4.2,Smartphone 128GB - High quality electronics product.
+2,"Laptop Pro 16""",Electronics,666.78,4.1,"Laptop Pro 16"" - High quality electronics product."
+3,Wireless Headphones,Electronics,267.32,4.8,Wireless Headphones - High quality electronics product.
+4,Smartwatch,Electronics,874.31,3.8,Smartwatch - High quality electronics product.
+5,Bluetooth Speaker,Electronics,160.28,3.6,Bluetooth Speaker - High quality electronics product.
+6,Yoga Mat,Fitness,791.25,4.1,Yoga Mat - High quality fitness product.
+7,Dumbbell Set,Fitness,209.73,4.4,Dumbbell Set - High quality fitness product.
+8,Treadmill,Fitness,147.91,4.7,Treadmill - High quality fitness product.
+9,Fitness Tracker,Fitness,544.83,3.7,Fitness Tracker - High quality fitness product.
+10,Jump Rope,Fitness,278.6,3.6,Jump Rope - High quality fitness product.
+11,Football,Sports,136.68,3.5,Football - High quality sports product.
+12,Basketball,Sports,264.8,4.3,Basketball - High quality sports product.
+13,Tennis Racket,Sports,483.66,5.0,Tennis Racket - High quality sports product.
+14,Running Shoes,Sports,600.25,4.2,Running Shoes - High quality sports product.
+15,Cricket Bat,Sports,599.13,3.9,Cricket Bat - High quality sports product.
+16,Microwave Oven,Home Appliances,267.38,4.4,Microwave Oven - High quality home appliances product.
+17,Air Purifier,Home Appliances,919.74,3.5,Air Purifier - High quality home appliances product.
+18,Coffee Maker,Home Appliances,70.92,4.5,Coffee Maker - High quality home appliances product.
+19,Vacuum Cleaner,Home Appliances,836.81,4.8,Vacuum Cleaner - High quality home appliances product.
+20,Blender,Home Appliances,374.54,4.4,Blender - High quality home appliances product.
+21,Wall Painting,Home Decor,159.82,3.5,Wall Painting - High quality home decor product.
+22,Vase,Home Decor,657.42,4.6,Vase - High quality home decor product.
+23,Decorative Lamp,Home Decor,829.94,4.6,Decorative Lamp - High quality home decor product.
+24,Cushion Set,Home Decor,276.84,4.2,Cushion Set - High quality home decor product.
+25,Curtains,Home Decor,306.04,3.7,Curtains - High quality home decor product.
+26,Backpack,Accessories,49.99,3.7,Backpack - High quality accessories product.
+27,Sunglasses,Accessories,312.45,4.8,Sunglasses - High quality accessories product.
+28,Leather Wallet,Accessories,300.14,4.4,Leather Wallet - High quality accessories product.
+29,Wristband,Accessories,473.89,4.8,Wristband - High quality accessories product.
+30,Handbag,Accessories,330.32,4.6,Handbag - High quality accessories product.
+31,Dining Table,Furniture,736.85,4.8,Dining Table - High quality furniture product.
+32,Office Chair,Furniture,914.94,3.5,Office Chair - High quality furniture product.
+33,Sofa Set,Furniture,736.27,4.1,Sofa Set - High quality furniture product.
+34,Bed Frame,Furniture,927.24,4.6,Bed Frame - High quality furniture product.
+35,Bookshelf,Furniture,252.08,4.8,Bookshelf - High quality furniture product.
